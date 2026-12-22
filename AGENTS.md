@@ -10,7 +10,7 @@
 - **本根可写**：本仓库根目录内的全部内容（源码、`docs/`、配置）；以及下列对应笔记区。
 - **对应笔记区（可写）**：
   - 关联实体组件系统 → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/Engs_notebook/Projects/关联实体组件系统`
-- **只读依赖**：（无）
+- **依赖**：（无）
 - **禁止写入**：任何未在本节列出的兄弟根；禁止按文档正文出现频次推断归属。
 - **归属判据**：笔记项目的工程仓库以其 `_docs-mirror/<仓库名>/` 目录名为准，远程一律取 `git config --get remote.origin.url`（UHW 唯一总设计 §9.16）。
 
